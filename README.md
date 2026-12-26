@@ -31,7 +31,7 @@ Start en ny session, og skriv `/trust-tier:setup`. Den henter ffmpeg, hvis det m
 - Dine originale optagelser bliver aldrig ændret.
 - Tjek altid videoerne, før du lægger dem op. Claude kan tælle forkert eller misforstå en trade.
 - Billeder fra dine optagelser bliver sendt til Claude, også det, der ellers er synligt på skærmen, fx Discord.
-- Priser slås op på FreakyVilles prisliste med dit eget login. Faste priser i reglerne er vejledende.
+- Priserne følger med i `scripts/priser.tsv`. De er spillerbestemte og vejledende, og de er hentet fra FreakyVilles prisliste for NPrison 26. december 2026. Du skal kun logge ind på FreakyVille, hvis en pris mangler, eller listen skal opdateres.
 - Pluginet er til rigtige trades.
 
 ## Opdater
