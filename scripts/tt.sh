@@ -18,7 +18,9 @@ FF="$B/ffmpeg.exe"; FP="$B/ffprobe.exe"
 [ -x "$FF" ] || { FF=$(command -v ffmpeg); FP=$(command -v ffprobe); }
 [ -n "$FF" ] && [ -n "$FP" ]; }
 D=$(cd "$(dirname "$0")" && pwd); P="$HOME/.claude/trust-tier"   # personlige filer, deles ikke med mappen
-PL="$P/priser.tsv"; [ -f "$PL" ] || PL="$D/priser.tsv"
+# nyeste prisliste vinder: brugerens egen opdaterede eller den medfølgende
+PL=$(for f in "$P/priser.tsv" "$D/priser.tsv"; do [ -f "$f" ] && echo "$(head -1 "$f" | grep -o '20[0-9-]*' | head -1)|$f"; done | sort -s -t'|' -k1,1r | head -1 | cut -d'|' -f2-)
+[ -n "$PL" ] || PL="$P/priser.tsv"
 KLIP="$HOME/Videos"; UD15="$HOME/Videos/Brugte klips"; UD68="$HOME/Downloads"; TYPE=spørg; ANTAL=4
 [ -f "$P/indstillinger.txt" ] && { read -r KLIP; read -r UD15; read -r UD68; read -r TYPE; read -r ANTAL || ANTAL=4; } < "$P/indstillinger.txt"
 [ "$ANTAL" = standard ] && ANTAL=4
