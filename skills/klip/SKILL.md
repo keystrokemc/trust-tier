@@ -31,6 +31,7 @@ Går antallet ikke op, så spørg (gælder ikke ved 1 lang video), hvad der skal
 
 - Brug kun videoer direkte i klipmappen, aldrig undermapper. Originaler ændres, flyttes og slettes aldrig.
 - Behold: værdifulde drops til og fra optageren, hjulet fra ca. 2 sek. før første tryk på "Bland" til vinderen vises, og droppet til vinderen. Klip resten væk. Spring ligegyldige ting over (fx iron pickaxe).
+- **Luft om hvert drop:** Start 1-2 sek. før det første item bliver droppet, og slut 1-2 sek. efter, at det sidste item er samlet op, ikke når det sidste er smidt. Klip aldrig, mens der stadig ligger items på jorden, som optageren er ved at samle op. Dropper optageren selv, så slut 1-2 sek. efter det sidste item er smidt, og modtageren har samlet op, hvis det kan ses. Kommer to drops så tæt, at luften overlapper, så behold det hele i ét stykke. Begynder eller slutter optagelsen for tidligt, eller er der et privat vindue, så tag så meget luft med som muligt.
 - Hver video slutter med et drop. Del aldrig et hjul fra dets drop. Rolls fra samme optagelse er nye items hver gang: egen tekst og værdi, men hold dem i samme video. Er der flere rolls, end det valgte antal pr. video, så del lige efter et drop til vinderen.
 - Klip Discord, Spotify, notifikationer, startmenu og andre private vinduer væk.
 - 1920x1080, 60 fps, ingen lyd.
@@ -60,7 +61,7 @@ Værktøjet er `tt.sh`. Kald det med `bash "${CLAUDE_PLUGIN_ROOT}/scripts/tt.sh"
 
 1. List videoerne i klipmappen, og sig, hvilke du bruger. Spring dem over, der står i `brugte.txt`, medmindre brugeren vil have dem med igen.
 2. `oversigt` på hver (højst 3 ad gangen). Se arkene, og find drops, hjul og vindere.
-3. `zoom` ved hvert drop: tæl dbs i inventory og item-log, læs navne, blok og hvem der dropper. `zoom` ved hjulet: find første tryk på "Bland" og vinderen.
+3. `zoom` ved hvert drop: tæl dbs i inventory og item-log, læs navne, blok og hvem der dropper. Find også det præcise tidspunkt for første item droppet og sidste item samlet op (mindst 2 billeder pr. sek.; når antallet i inventory holder op med at stige, og jorden er tom). `zoom` ved hjulet: find første tryk på "Bland" og vinderen.
 4. Slå priser op med `tt.sh pris`, og saml tvivlsspørgsmål i én besked.
 5. Skriv en klipfil pr. trade, og kør `klip`:
    ```
@@ -70,7 +71,7 @@ Værktøjet er `tt.sh`. Kald det med `bash "${CLAUDE_PLUGIN_ROOT}/scripts/tt.sh"
    103.4 126.6 - C:/Users/navn/Videos/fil.mp4
    ```
    Hver linje: start, slut, filter, fil. Filter er `-` for intet, ellers et ffmpeg-filter uden mellemrum, fx `delogo=x=1448:y=92:w=270:h=86` (NVIDIA-popup øverst til højre) eller `crop=...`.
-6. `tjek` på hvert klip: teksten passer, intet privat, slutter på drop. Ret, og kør igen.
+6. `tjek` på hvert klip: teksten passer, intet privat, slutter på drop, og hvert drop har luft før og efter, så alt når at blive samlet op. Ret, og kør igen.
 7. `saml` til `video N.mp4` fra næste ledige nummer (se begge mapper til færdige videoer). Overskriv aldrig. `tjek` hver færdig video, og kontrollér med `info`, at der kun er et videospor.
 8. Læg dem i mappen for typen. Drive: browserværktøjet tager højst 10 MB pr. fil, så brugeren trækker selv filerne ind.
 9. Slut med en tabel: video, tekst, værdi, klips og klips i alt (og stacks-listen ved 6/7/8). Nævn antagelser, og hvilke optagelser der ikke blev brugt og hvorfor. Skriv de brugte optagelsers filnavne i `brugte.txt` (ét pr. linje), når videoerne er færdige. Mind om at flytte brugte klip til en undermappe.
