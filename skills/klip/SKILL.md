@@ -47,7 +47,7 @@ Går antallet ikke op, så spørg (gælder ikke ved 1 lang video), hvad der skal
 - I C står mange priser i `Ibs` (iron blocks): "4-6 stacks Ibs" = 4-6 stacks iron blocks. 4 stacks Ibs = ca. 1 stack dbs (16 dbs pr. stack).
 - Samme item kan stå flere steder med forskellig pris. Vælg den kategori, der passer til blokken, og spørg, hvis det er uklart.
 - "Sælgers Pris", "Se Kommentar", "Ikke prissat" eller intet fund: spørg brugeren. Gæt ikke.
-- Listen er et øjebliksbillede (dato i første linje af `priser.tsv`). Er den over en måned gammel, så sig det, og tilbyd at opdatere fra https://freakyville.dk/priser/nprison (kræver login). Åbn siderne som en almindelig besøgende, ca. 20 sek. pr. kategori, kald ikke `/api/` direkte, og stop, hvis siden svarer "For mange forsøg".
+- Listen er et øjebliksbillede (dato i første linje af `priser.tsv`). Er den over en måned gammel, så sig det, og tilbyd at opdatere fra https://freakyville.dk/priser/nprison (kræver login). Åbn siderne som en almindelig besøgende, ca. 20 sek. pr. kategori, kald ikke `/api/` direkte, og stop, hvis siden svarer "For mange forsøg". Gem den nye liste som `~/.claude/trust-tier/priser.tsv` med samme format og dato i første linje; den nyeste liste bruges automatisk.
 - Heads: under 2 stacks "delle head", ca. 2-5 kategorien (fx "Vaske head"), over 5 navnet.
 - Priser fra brugeren (dec. 2026): Forstenet 1 stack, Allium ca. 38 stacks, 1 stack iron blocks i C ca. 16 dbs.
 - Vagt gear: godt piece ca. 1 stack (ca. 2 dbs pr. 10 durability), leg hat/P3 hat 20-32 dbs, vagt stick 20 dbs i B og 8 i A, fuldt sæt (sko, bukser, plate, leg hat, sværd, stick) ca. 5 stacks. Uden hat: "3 sæt vagt gear uden hat".
