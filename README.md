@@ -19,6 +19,7 @@ Start en ny session, og skriv `/trust-tier:setup`. Den henter ffmpeg, hvis det m
 
 | Kommando | Gør |
 |---|---|
+| `/trust-tier:commands` | Viser en oversigt over alle kommandoer og dine indstillinger |
 | `/trust-tier:setup` | Opsætning: mapper, trust tier og antal klips pr. video |
 | `/trust-tier:klip` | Laver videoer af klippene i din mappe |
 | `/trust-tier:klip test` | Laver kun ét klip, så du kan se stilen først |
