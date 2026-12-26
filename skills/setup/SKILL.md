@@ -16,5 +16,5 @@ Lav kun dette, og klip ingen videoer.
    - **Trust tier:** Hvilken trust tier er du? (kan ændres senere) Præcis to svarmuligheder: `Trust tier 1-5` og `Trust tier 6-8`.
    - **Antal:** Hvor mange klips (trades/MM) skal der være i hver video? Svarmuligheder: `4 (standard)`, `3`, `5`, `1 lang video` (alle klips samlet i én video; send `alle` til setup); et andet tal kan skrives under "Other".
 3. Sig, at ffmpeg (gratis, pakken `Gyan.FFmpeg.Essentials`) bliver hentet med winget, hvis det mangler. At brugeren skrev `setup`, er et ja til det. Kør så `bash "${CLAUDE_PLUGIN_ROOT}/scripts/tt.sh" setup "<klipmappe>" "<færdige 1-5>" "<færdige 6-8>" "<1-5|6-8>" "<tal|alle>"` med 10 min. timeout. Ved `FEJL`: forklar den i almindeligt sprog, og hjælp med at løse den.
-4. Mangler `priser.tsv`, så sig, at brugeren skal logge ind på FreakyVille i browserpanelet, når priser skal slås op. Hent ikke listen uopfordret.
+4. Prislisten følger med pluginet. Sig kort, at brugeren kun skal logge ind på FreakyVille, hvis en pris mangler, eller listen skal opdateres. Hent ikke en ny liste uopfordret.
 5. Slut med mapperne, og hvordan man starter: `/trust-tier:klip 1-5 test` eller `/trust-tier:klip 6-8 test`. Setup kan køres igen for at ændre mapperne og antal pr. video, og `/trust-tier:update` skifter trust tier.
