@@ -23,7 +23,6 @@ Start en ny session, og skriv `/trust-tier:setup`. Den henter ffmpeg, hvis det m
 | `/trust-tier:setup` | Opsætning: mapper, trust tier og antal klips pr. video |
 | `/trust-tier:klip` | Laver videoer af klippene i din mappe |
 | `/trust-tier:klip test` | Laver kun ét klip, så du kan se stilen først |
-| `/trust-tier:klip 6-8` | Bruger en anden type denne ene gang (`1-5` eller `6-8`) |
 | `/trust-tier:update` | Skift trust tier, når du stiger |
 
 ## Godt at vide
